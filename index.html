@@ -29,6 +29,9 @@
 
   <link rel="stylesheet" href="style.css?v=3.6">
   <link rel="stylesheet" href="hero.css?v=2">
+  <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+  <link rel="stylesheet" href="christmas-sale.css">
+  <!-- END TEMP: CHRISTMAS 2026 -->
 
   <!-- Canonical & Open Graph Metadata for AI & Search Engines -->
   <link rel="canonical" href="https://vanevgallery.com/">
@@ -116,8 +119,17 @@
 <body>
 
 
+  <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+  <aside class="announcement-bar xmas-announcement" role="region" aria-label="Christmas Sale Announcement" data-xmas-temp>
+    <div class="container announcement-inner">
+      <span class="announcement-text"><span class="xmas-announcement-badge">CHRISTMAS SALE</span><strong>Dining Sets from $595</strong> <span class="announcement-desktop">&bull; Leather Sectional $2,998 &bull; Free Nightstand w/ Complete Bedroom Set &bull; 15 Mo. 0% APR*</span></span>
+      <a href="#christmas-sale" class="announcement-link">View Deals &rarr;</a>
+    </div>
+  </aside>
+  <!-- END TEMP: CHRISTMAS 2026 -->
+
   <!-- Global Announcement Bar -->
-  <aside class="announcement-bar" role="region" aria-label="Store Announcement">
+  <aside class="announcement-bar" role="region" aria-label="Store Announcement" data-xmas-fallback hidden>
     <div class="container announcement-inner">
       <span class="announcement-text"><span class="announcement-desktop">In-Stock Furniture &amp; Mattresses &bull; Fast
           Local Delivery &bull; </span>1586 Barber Greene Rd, DeKalb</span>
@@ -248,15 +260,33 @@
         <div class="hero-slides-wrapper">
           <div class="hero-slides-track" id="heroTrack">
 
+            <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+            <div class="hero-slide hx-s1 hx-xmas active" role="group" aria-roledescription="slide" aria-label="Christmas Sale" data-xmas-temp>
+              <div class="hx-bg">
+                <img src="photos/furniture/dining-set-cream-gold-marble.png" alt="Cream and gold marble 5-piece dining set featured in the VV Gallery Christmas Sale">
+              </div>
+              <div class="container hx-s1-inner">
+                <div class="hx-copy">
+                  <span class="hx-xmas-eyebrow">Christmas Sale &bull; Oferta De Navidad</span>
+                  <h1 id="hero-title" class="hx-title">Holiday savings in stock.</h1>
+                  <p class="hx-sub">Dining sets from $595, Italian leather sectional $2,998, and a free nightstand with any complete bedroom set.</p>
+                  <div class="hx-actions">
+                    <a href="#christmas-sale" class="hx-btn hx-btn--light">See Christmas deals</a>
+                    <a href="contact.html" class="hx-btn hx-btn--ghost-light">Visit the showroom</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- END TEMP: CHRISTMAS 2026 -->
 
             <!-- Concept 1: Full-bleed room photo (Arhaus / RH style) -->
-            <div class="hero-slide hx-s1 active" role="group" aria-roledescription="slide" aria-label="1 of 4">
+            <div class="hero-slide hx-s1" role="group" aria-roledescription="slide" aria-label="Showroom">
               <div class="hx-bg">
                 <img src="photos/furniture/hero-living.jpg" alt="A styled living room with furniture from VV Gallery">
               </div>
               <div class="container hx-s1-inner">
                 <div class="hx-copy">
-                  <h1 id="hero-title" class="hx-title">Quality furniture for real homes.</h1>
+                  <h2 class="hx-title">Quality furniture for real homes.</h2>
                   <p class="hx-sub">In-stock sofas, bedroom sets and dining tables at honest prices. Family owned, on Barber Greene Rd in DeKalb.</p>
                   <div class="hx-actions">
                     <a href="#collection-grid" class="hx-btn hx-btn--light">Shop in-stock furniture</a>
@@ -328,10 +358,13 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
               </button>
               <div class="hero-carousel-dots" role="tablist" aria-label="Choose slide">
-                <button class="hero-dot active" role="tab" aria-selected="true" aria-label="Slide 1: Showroom" data-slide="0"></button>
-                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2: Sectional recliner" data-slide="1"></button>
-                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3: Shop by room" data-slide="2"></button>
-                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 4: Financing" data-slide="3"></button>
+                <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+                <button class="hero-dot active" role="tab" aria-selected="true" aria-label="Christmas Sale" data-slide="0" data-xmas-temp></button>
+                <!-- END TEMP: CHRISTMAS 2026 -->
+                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 1: Showroom" data-slide="1"></button>
+                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2: Dual power recliners" data-slide="2"></button>
+                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3: Shop by room" data-slide="3"></button>
+                <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 4: Financing" data-slide="4"></button>
               </div>
               <button type="button" class="hero-nav-arrow next" aria-label="Next slide">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
@@ -399,6 +432,70 @@
       </div>
     </section>
 
+    <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+    <section class="xmas-showcase" id="christmas-sale" aria-labelledby="xmas-heading" data-xmas-temp>
+      <div class="container">
+        <div class="xmas-editorial-head">
+          <div>
+            <span class="xmas-editorial-kicker">Christmas Sale &bull; Oferta De Navidad</span>
+            <h2 id="xmas-heading" class="xmas-editorial-title">Holiday Specials in Stock</h2>
+            <p class="xmas-editorial-sub"><strong>15 months without interest</strong> with Synchrony* &bull; Same-week DeKalb pickup &amp; delivery</p>
+          </div>
+          <a href="contact.html" class="xmas-editorial-link">Visit the Showroom &rarr;</a>
+        </div>
+
+        <div class="xmas-deal-tiles">
+          <a href="dining.html" class="xmas-deal-tile">
+            <div class="xmas-tile-top">
+              <span class="xmas-tile-tag">From $595</span>
+              <span class="xmas-tile-dept">Dining</span>
+            </div>
+            <div class="xmas-tile-body">
+              <h3 class="xmas-tile-title">Dining Sets &amp; Clearance</h3>
+              <p class="xmas-tile-meta">5-pc sets <strong>$795&ndash;$1,195</strong> &bull; 6-pc clearance <strong>$595</strong></p>
+            </div>
+            <span class="xmas-tile-cta">Shop Dining &rarr;</span>
+          </a>
+
+          <a href="living.html" class="xmas-deal-tile">
+            <div class="xmas-tile-top">
+              <span class="xmas-tile-tag">$2,998</span>
+              <span class="xmas-tile-dept">Living</span>
+            </div>
+            <div class="xmas-tile-body">
+              <h3 class="xmas-tile-title">Leather Sectional</h3>
+              <p class="xmas-tile-meta"><del>$3,300</del> <strong>$2,998</strong> ($54/wk*) &bull; Cognac leather</p>
+            </div>
+            <span class="xmas-tile-cta">Shop Living &rarr;</span>
+          </a>
+
+          <a href="living.html" class="xmas-deal-tile">
+            <div class="xmas-tile-top">
+              <span class="xmas-tile-tag">$1,498</span>
+              <span class="xmas-tile-dept">Lovesac</span>
+            </div>
+            <div class="xmas-tile-body">
+              <h3 class="xmas-tile-title">Lovesac Modular Sofa</h3>
+              <p class="xmas-tile-meta"><strong>$1,498</strong> ($27/wk*) &bull; 4 colors, same price</p>
+            </div>
+            <span class="xmas-tile-cta">Shop Living &rarr;</span>
+          </a>
+
+          <a href="bedroom.html" class="xmas-deal-tile">
+            <div class="xmas-tile-top">
+              <span class="xmas-tile-tag">Free Gift</span>
+              <span class="xmas-tile-dept">Bedroom</span>
+            </div>
+            <div class="xmas-tile-body">
+              <h3 class="xmas-tile-title">Complete Bedroom Sets</h3>
+              <p class="xmas-tile-meta">Buy the set, <strong>get a nightstand on us</strong></p>
+            </div>
+            <span class="xmas-tile-cta">Shop Bedroom &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- END TEMP: CHRISTMAS 2026 -->
 
     <!-- POPULAR CATEGORIES -->
     <section class="section curated-rooms" id="curated-rooms" aria-labelledby="rooms-heading">
@@ -467,11 +564,17 @@
                 <img src="photos/furniture/dining-set-espresso-counter-storage.jpg" alt="Dining Room Sets with 4 Chairs"
                   class="room-img" loading="lazy">
               </a>
-              <span class="category-deal-badge special-price">From $645</span>
+              <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+              <span class="category-deal-badge xmas-special" data-xmas-temp>Clearance &bull; $595</span>
+              <span class="category-deal-badge special-price" data-xmas-fallback hidden>From $645</span>
+              <!-- END TEMP: CHRISTMAS 2026 -->
             </div>
             <div class="room-info">
               <h3 class="room-title">Dining Room Sets</h3>
-              <p class="room-meta">Complete dining table sets with 4 chairs from $645.</p>
+              <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+              <p class="room-meta" data-xmas-temp>Christmas dining sets from $795 &amp; 6-piece clearance $595.</p>
+              <p class="room-meta" data-xmas-fallback hidden>Complete dining table sets with 4 chairs from $645.</p>
+              <!-- END TEMP: CHRISTMAS 2026 -->
               <a href="dining.html" class="room-link">Shop Dining &rarr;</a>
             </div>
           </article>
@@ -558,7 +661,10 @@
             <div class="product-media-wrap">
               <img src="photos/furniture/living-deep-seat-sofa-cream.jpg"
                 alt="Modular Deep-Seat Sofa in Tonal Chantilly Luxe Chenille — 3 Seats, 5 Sides" class="product-img" loading="lazy">
-              <span class="product-status-tag highlight-tag">$1,498 &bull; 3 Seats + 5 Sides</span>
+              <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+              <span class="xmas-card-badge" data-xmas-temp>Christmas Sale</span>
+              <span class="product-status-tag highlight-tag" data-xmas-fallback hidden>$1,498 &bull; 3 Seats + 5 Sides</span>
+              <!-- END TEMP: CHRISTMAS 2026 -->
             </div>
             <div class="product-details">
               <div class="product-swatch-row">
@@ -574,7 +680,7 @@
                 <h3 class="product-name">Modular Deep-Seat Sofa</h3>
                 <span class="product-price">$1,498</span>
               </div>
-              <p class="product-sub"><strong>3 Seats + 5 Sides Setup.</strong> Available in 4 colors: Tonal Chantilly Luxe Chenille, Charcoal Grey Corded Velvet, Sky Grey Corded Velvet, and Flagstone Brushed Weave.</p>
+              <p class="product-sub"><strong>3 Seats + 5 Sides Setup.</strong> Available in 4 colors: Tonal Chantilly Luxe Chenille, Charcoal Grey Corded Velvet, Sky Grey Corded Velvet, and Flagstone Brushed Weave.<!-- BEGIN TEMP: CHRISTMAS 2026 --><br><span class="xmas-weekly-note" data-xmas-temp>Synchrony: $27/wk* &bull; 15 months without interest</span><!-- END TEMP: CHRISTMAS 2026 --></p>
               <div class="product-actions">
                 <a href="living.html" class="btn-subtle-add">View Living Details &rarr;</a>
               </div>
@@ -652,15 +758,21 @@
             <div class="product-media-wrap">
               <img src="photos/furniture/dining-set-cream-gold-marble.png"
                 alt="Glam Cream and Gold Veined Marble Dining Set with 4 Chairs" class="product-img" loading="lazy">
+              <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+              <span class="xmas-card-badge" data-xmas-temp>Christmas Sale</span>
+              <!-- END TEMP: CHRISTMAS 2026 -->
             </div>
             <div class="product-details">
               <span class="product-category-tag">Marble Dining Suite</span>
               <div class="product-top-row">
                 <h3 class="product-name">Cream &amp; Gold Marble Dining Set</h3>
-                <span class="product-price">$1,398</span>
+                <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+                <span class="product-price xmas-price-wrap" data-xmas-temp><del class="xmas-price-old">$1,398</del> <span class="xmas-price-sale">$1,195</span></span>
+                <span class="product-price" data-xmas-fallback hidden>$1,398</span>
+                <!-- END TEMP: CHRISTMAS 2026 -->
               </div>
               <p class="product-sub">Veined marble dining table with brushed gold trim, complete with 4 plush cream
-                ribbed velvet comfort chairs.</p>
+                ribbed velvet comfort chairs.<!-- BEGIN TEMP: CHRISTMAS 2026 --><br><span class="xmas-weekly-note" data-xmas-temp>Synchrony: $22/wk* &bull; 15 months without interest</span><!-- END TEMP: CHRISTMAS 2026 --></p>
               <div class="product-actions">
                 <a href="dining.html" class="btn-subtle-add">View Dining Details &rarr;</a>
               </div>

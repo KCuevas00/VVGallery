@@ -13,12 +13,24 @@
   <link rel="icon" type="image/png" href="photos/favicon.png">
   <link rel="shortcut icon" href="photos/favicon.ico">
   <link rel="stylesheet" href="style.css?v=3.6">
+  <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+  <link rel="stylesheet" href="christmas-sale.css">
+  <!-- END TEMP: CHRISTMAS 2026 -->
 </head>
 <body>
 
 
+  <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+  <aside class="announcement-bar xmas-announcement" role="region" aria-label="Christmas Sale Announcement" data-xmas-temp>
+    <div class="container announcement-inner">
+      <span class="announcement-text"><span class="xmas-announcement-badge">CHRISTMAS SALE</span><strong>Leather Sectional $2,998</strong> <span class="announcement-desktop">&bull; Lovesac Modular Sofa $1,498 &bull; 15 Mo. 0% APR*</span></span>
+      <a href="index.html#christmas-sale" class="announcement-link">All Deals &rarr;</a>
+    </div>
+  </aside>
+  <!-- END TEMP: CHRISTMAS 2026 -->
+
   <!-- Announcement Bar -->
-  <aside class="announcement-bar" role="region" aria-label="Store Announcement">
+  <aside class="announcement-bar" role="region" aria-label="Store Announcement" data-xmas-fallback hidden>
     <div class="container announcement-inner">
       <span class="announcement-text"><span class="announcement-desktop">In-Stock Furniture &amp; Mattresses &bull; Fast Local Delivery &bull; </span>1586 Barber Greene Rd, DeKalb</span>
       <a href="contact.html" class="announcement-link">Showroom &rarr;</a>
@@ -158,6 +170,20 @@
       </div>
     </section>
 
+    <!-- BEGIN TEMP: CHRISTMAS 2026 -->
+    <section class="xmas-category-strip" aria-label="Christmas Living Room Specials" data-xmas-temp>
+      <div class="container xmas-category-inner">
+        <div class="xmas-category-copy">
+          <span class="xmas-pill">Christmas Sale</span>
+          <span><strong>Leather Sectional $2,998</strong> ($54/wk*) &bull; <strong>Lovesac Modular Sofa $1,498</strong> ($27/wk*) &bull; 15 months without interest*</span>
+        </div>
+        <div class="xmas-category-actions">
+          <a href="index.html#christmas-sale" class="xmas-link-btn">All Christmas Deals &rarr;</a>
+        </div>
+      </div>
+    </section>
+    <!-- END TEMP: CHRISTMAS 2026 -->
+
 
     <!-- Living Products Grid (In-Stock Products Only) -->
     <section class="section collection-matrix" style="padding-top: 40px;">
@@ -201,7 +227,10 @@
           <article class="product-item">
             <div class="product-media-wrap">
               <img src="photos/furniture/living-deep-seat-sofa-cream.jpg" alt="Modular Deep-Seat Sofa in Tonal Chantilly Luxe Chenille — 3 Seats, 5 Sides" class="product-img" loading="lazy">
-              <span class="product-status-tag highlight-tag">$1,498 &bull; 3 Seats + 5 Sides</span>
+              <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+              <span class="xmas-card-badge" data-xmas-temp>Christmas Sale</span>
+              <span class="product-status-tag highlight-tag" data-xmas-fallback hidden>$1,498 &bull; 3 Seats + 5 Sides</span>
+              <!-- END TEMP: CHRISTMAS 2026 -->
             </div>
             <div class="product-details">
               <div class="product-swatch-row">
@@ -217,7 +246,7 @@
                 <h3 class="product-name">Modular Deep-Seat Sofa</h3>
                 <span class="product-price">$1,498</span>
               </div>
-              <p class="product-sub"><strong>3 Seats + 5 Sides Modular Setup.</strong> Available in 4 colors: Tonal Chantilly Luxe Chenille, Charcoal Grey Corded Velvet, Sky Grey Corded Velvet, and Flagstone Brushed Weave.</p>
+              <p class="product-sub"><strong>3 Seats + 5 Sides Modular Setup.</strong> Available in 4 colors at the same price: Tonal Chantilly Luxe Chenille (VV00002), Charcoal Grey Corded Velvet (VV00009), Sky Grey Corded Velvet (VV00017), and Flagstone Brushed Weave (VV00025).<!-- BEGIN TEMP: CHRISTMAS 2026 --><br><span class="xmas-weekly-note" data-xmas-temp>Synchrony: $27/wk* &bull; 15 months without interest</span><!-- END TEMP: CHRISTMAS 2026 --></p>
               <div class="product-actions">
                 <a href="contact.html" class="btn-subtle-add">Inquire / Try in Store</a>
               </div>
@@ -228,14 +257,20 @@
           <article class="product-item">
             <div class="product-media-wrap">
               <img src="photos/furniture/living-italian-leather-sectional-cognac.jpg" alt="Cognac Italian Leather Sectional with Ottoman" class="product-img" loading="lazy">
-              <span class="product-status-tag highlight-tag">$3,300 &bull; Genuine Leather</span>
+              <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+              <span class="xmas-card-badge" data-xmas-temp>Christmas Sale</span>
+              <span class="product-status-tag highlight-tag" data-xmas-fallback hidden>$3,300 &bull; Genuine Leather</span>
+              <!-- END TEMP: CHRISTMAS 2026 -->
             </div>
             <div class="product-details">
               <div class="product-top-row">
                 <h3 class="product-name">Italian Leather Sectional &amp; Ottoman</h3>
-                <span class="product-price">$3,300</span>
+                <!-- BEGIN TEMP: CHRISTMAS 2026 (restore fallback) -->
+                <span class="product-price xmas-price-wrap" data-xmas-temp><del class="xmas-price-old">$3,300</del> <span class="xmas-price-sale">$2,998</span></span>
+                <span class="product-price" data-xmas-fallback hidden>$3,300</span>
+                <!-- END TEMP: CHRISTMAS 2026 -->
               </div>
-              <p class="product-sub">Genuine top-grain cognac Italian leather sectional with contrast baseball stitching, matching oversized square ottoman, and designer accent pillows.</p>
+              <p class="product-sub">Genuine top-grain cognac Italian leather sectional with chaise, contrast baseball stitching, matching oversized square ottoman, and designer accent pillows.<!-- BEGIN TEMP: CHRISTMAS 2026 --><br><span class="xmas-weekly-note" data-xmas-temp>Synchrony: $54/wk* &bull; 15 months without interest &bull; Item VV000277</span><!-- END TEMP: CHRISTMAS 2026 --></p>
               <div class="product-actions">
                 <a href="contact.html" class="btn-subtle-add">Inquire / Try in Store</a>
               </div>
