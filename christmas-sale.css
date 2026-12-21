@@ -1,70 +1,69 @@
 /*
   ==========================================================================
-  TEMPORARY CAMPAIGN: BLACK FRIDAY SALE (NOV. 23 – NOV. 28, 2026)
-  Editorial light/hairline styling with refined crimson (#b4232c) accents
-  for specials, matching VV Gallery's museum-minimal aesthetic.
+  TEMPORARY CAMPAIGN: CHRISTMAS SALE 2026 (OFERTA DE NAVIDAD)
+  Isolated stylesheet so post-holiday removal leaves style.css & hero.css clean.
   ==========================================================================
 */
 
 :root {
-  --bf-red: #b4232c;
-  --bf-red-dark: #8f1a22;
+  --xmas-red: #b4232c;
+  --xmas-red-dark: #8f1a22;
 }
 
-/* ---------- Global Black Friday Announcement Bar ---------- */
-.announcement-bar.bf-announcement {
+/* ---------- Global Christmas Sale Announcement Bar ---------- */
+.announcement-bar.xmas-announcement {
   background: #11100e;
-  border-bottom: 1px solid var(--bf-red);
+  border-bottom: 1px solid var(--xmas-red);
   color: #f6f1e7;
 }
 
-.bf-announcement .announcement-inner {
+.xmas-announcement .announcement-inner {
   gap: 12px;
 }
 
-.bf-announcement-badge {
+.xmas-announcement-badge {
   display: inline-flex;
   align-items: center;
   padding: 2px 8px;
   margin-right: 8px;
   border-radius: 2px;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
 
-.bf-announcement .announcement-text strong {
+.xmas-announcement .announcement-text strong {
   color: #ffffff;
   font-weight: 600;
 }
 
-.bf-announcement .announcement-link {
+.xmas-announcement .announcement-link {
   color: #f5b7ba;
 }
 
-.bf-announcement .announcement-link:hover {
+.xmas-announcement .announcement-link:hover {
   color: #ffffff;
 }
 
 /* ---------- Hero Slide 0: Full-Bleed Editorial Slide (matches .hx-s1) ---------- */
-.hx-hero .hx-bf .hx-bg img {
-  object-position: center 58%;
+.hx-hero .hx-xmas .hx-bg img {
+  object-position: center 55%;
 }
 
-.hx-hero .hx-bf .hx-bg::after {
+.hx-hero .hx-xmas .hx-bg::after {
   background:
-    linear-gradient(to top, rgba(14, 12, 10, 0.86) 0%, rgba(14, 12, 10, 0.52) 45%, rgba(14, 12, 10, 0.16) 100%),
-    linear-gradient(to right, rgba(14, 12, 10, 0.55) 0%, rgba(14, 12, 10, 0) 62%);
+    linear-gradient(to top, rgba(14, 12, 10, 0.88) 0%, rgba(14, 12, 10, 0.56) 45%, rgba(14, 12, 10, 0.18) 100%),
+    linear-gradient(to right, rgba(14, 12, 10, 0.58) 0%, rgba(14, 12, 10, 0) 64%);
 }
 
-.hx-bf-eyebrow {
+.hx-xmas-eyebrow {
   display: inline-block;
   padding: 4px 10px;
   margin-bottom: 12px;
   border-radius: 2px;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   font-size: 0.7rem;
   font-weight: 700;
@@ -72,14 +71,14 @@
   text-transform: uppercase;
 }
 
-/* ---------- Editorial #black-friday Specials Section ---------- */
-.bf-showcase {
+/* ---------- Editorial #christmas-sale Specials Section ---------- */
+.xmas-showcase {
   padding: 56px 0;
   background: #faf8f5;
   border-bottom: 1px solid var(--color-border-hairline);
 }
 
-.bf-editorial-head {
+.xmas-editorial-head {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
@@ -88,13 +87,13 @@
   margin-bottom: 28px;
 }
 
-.bf-editorial-kicker {
+.xmas-editorial-kicker {
   display: inline-flex;
   align-items: center;
   padding: 4px 10px;
   margin-bottom: 10px;
   border-radius: 2px;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   font-size: 0.68rem;
   font-weight: 700;
@@ -102,7 +101,7 @@
   text-transform: uppercase;
 }
 
-.bf-editorial-title {
+.xmas-editorial-title {
   font-family: var(--font-serif);
   font-size: clamp(2rem, 3.8vw, 3rem);
   font-weight: 500;
@@ -112,57 +111,57 @@
   margin-bottom: 6px;
 }
 
-.bf-editorial-sub {
+.xmas-editorial-sub {
   font-size: 0.95rem;
   color: var(--color-text-muted);
   line-height: 1.5;
 }
 
-.bf-editorial-sub strong {
+.xmas-editorial-sub strong {
   color: var(--color-text-main);
   font-weight: 600;
 }
 
-.bf-editorial-link {
+.xmas-editorial-link {
   font-size: 0.88rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--color-text-main);
-  border-bottom: 1px solid var(--bf-red);
+  border-bottom: 1px solid var(--xmas-red);
   padding-bottom: 3px;
   white-space: nowrap;
 }
 
-.bf-editorial-link:hover {
-  color: var(--bf-red);
+.xmas-editorial-link:hover {
+  color: var(--xmas-red);
 }
 
 /* 4 Clean Deal Tiles */
-.bf-deal-tiles {
+.xmas-deal-tiles {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 
-.bf-deal-tile {
+.xmas-deal-tile {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 20px;
   background: #ffffff;
   border: 1px solid var(--color-border-hairline);
-  border-top: 2px solid var(--bf-red);
+  border-top: 2px solid var(--xmas-red);
   border-radius: 3px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.bf-deal-tile:hover {
+.xmas-deal-tile:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(17, 17, 17, 0.06);
-  border-color: var(--bf-red);
+  border-color: var(--xmas-red);
 }
 
-.bf-tile-top {
+.xmas-tile-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -170,11 +169,11 @@
   margin-bottom: 12px;
 }
 
-.bf-tile-tag {
+.xmas-tile-tag {
   display: inline-block;
   padding: 3px 8px;
   border-radius: 2px;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   font-size: 0.68rem;
   font-weight: 700;
@@ -182,7 +181,7 @@
   text-transform: uppercase;
 }
 
-.bf-tile-dept {
+.xmas-tile-dept {
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -190,7 +189,7 @@
   color: var(--color-text-light);
 }
 
-.bf-tile-title {
+.xmas-tile-title {
   font-family: var(--font-serif);
   font-size: 1.35rem;
   font-weight: 600;
@@ -199,24 +198,24 @@
   margin-bottom: 6px;
 }
 
-.bf-tile-meta {
+.xmas-tile-meta {
   font-size: 0.86rem;
   color: var(--color-text-muted);
   line-height: 1.45;
   margin-bottom: 14px;
 }
 
-.bf-tile-meta del {
+.xmas-tile-meta del {
   color: var(--color-text-light);
   margin-right: 4px;
 }
 
-.bf-tile-meta strong {
-  color: var(--bf-red);
+.xmas-tile-meta strong {
+  color: var(--xmas-red);
   font-weight: 700;
 }
 
-.bf-tile-cta {
+.xmas-tile-cta {
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -227,19 +226,19 @@
   gap: 4px;
 }
 
-.bf-deal-tile:hover .bf-tile-cta {
-  color: var(--bf-red);
+.xmas-deal-tile:hover .xmas-tile-cta {
+  color: var(--xmas-red);
 }
 
-/* ---------- Special Badges Across Product & Category Cards ---------- */
-.category-deal-badge.bf-special,
-.bf-card-badge {
-  background: var(--bf-red);
-  border-color: var(--bf-red);
+/* ---------- Special Badges & Weekly Financing Note on Product Cards ---------- */
+.category-deal-badge.xmas-special,
+.xmas-card-badge {
+  background: var(--xmas-red);
+  border-color: var(--xmas-red);
   color: #ffffff;
 }
 
-.bf-card-badge {
+.xmas-card-badge {
   position: absolute;
   top: 12px;
   left: 12px;
@@ -254,25 +253,33 @@
   pointer-events: none;
 }
 
-.bf-card-price-wrap {
+.xmas-price-wrap {
   display: inline-flex;
   align-items: baseline;
   gap: 8px;
 }
 
-.bf-card-price-old {
+.xmas-price-old {
   font-size: 0.85rem;
   color: var(--color-text-light);
   text-decoration: line-through;
 }
 
-.bf-card-price-sale {
-  color: var(--bf-red);
+.xmas-price-sale {
+  color: var(--xmas-red);
   font-weight: 700;
 }
 
-/* ---------- Category Page Black Friday Strip ---------- */
-.bf-category-strip {
+.xmas-weekly-note {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--xmas-red);
+}
+
+/* ---------- Category Page Christmas Sale Strip ---------- */
+.xmas-category-strip {
   background: #faf8f5;
   color: var(--color-text-main);
   border-top: 1px solid var(--color-border-hairline);
@@ -280,7 +287,7 @@
   padding: 14px 0;
 }
 
-.bf-category-inner {
+.xmas-category-inner {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -288,7 +295,7 @@
   gap: 12px 20px;
 }
 
-.bf-category-copy {
+.xmas-category-copy {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -300,15 +307,15 @@
   color: var(--color-text-muted);
 }
 
-.bf-category-copy strong {
+.xmas-category-copy strong {
   color: var(--color-text-main);
   font-weight: 600;
 }
 
-.bf-es-pill {
+.xmas-pill {
   display: inline-block;
   padding: 3px 9px;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   font-size: 0.68rem;
   font-weight: 700;
@@ -317,7 +324,7 @@
   border-radius: 2px;
 }
 
-.bf-category-actions {
+.xmas-category-actions {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -325,7 +332,7 @@
   flex-shrink: 0;
 }
 
-.bf-link-btn {
+.xmas-link-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -335,74 +342,73 @@
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  background: var(--bf-red);
+  background: var(--xmas-red);
   color: #ffffff;
   white-space: nowrap;
 }
 
-.bf-link-btn:hover {
-  background: var(--bf-red-dark);
+.xmas-link-btn:hover {
+  background: var(--xmas-red-dark);
   color: #ffffff;
 }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
-  .bf-deal-tiles {
+  .xmas-deal-tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 820px) {
-  .bf-category-inner {
+  .xmas-category-inner {
     flex-wrap: wrap;
   }
 }
 
 @media (max-width: 640px) {
-  .bf-showcase {
+  .xmas-showcase {
     padding: 36px 0;
   }
 
-  .bf-editorial-head {
+  .xmas-editorial-head {
     margin-bottom: 18px;
   }
 
-  /* Compact sleek deal rows on mobile */
-  .bf-deal-tiles {
+  .xmas-deal-tiles {
     grid-template-columns: minmax(0, 1fr);
     gap: 10px;
   }
 
-  .bf-deal-tile {
+  .xmas-deal-tile {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     gap: 6px 14px;
     padding: 14px 16px;
     border-top: 1px solid var(--color-border-hairline);
-    border-left: 3px solid var(--bf-red);
+    border-left: 3px solid var(--xmas-red);
   }
 
-  .bf-tile-top {
+  .xmas-tile-top {
     grid-column: 1 / -1;
     margin-bottom: 2px;
   }
 
-  .bf-tile-body {
+  .xmas-tile-body {
     min-width: 0;
   }
 
-  .bf-tile-title {
+  .xmas-tile-title {
     font-size: 1.15rem;
     margin-bottom: 2px;
   }
 
-  .bf-tile-meta {
+  .xmas-tile-meta {
     margin-bottom: 0;
     font-size: 0.82rem;
   }
 
-  .bf-tile-cta {
+  .xmas-tile-cta {
     white-space: nowrap;
     font-size: 0.72rem;
   }
